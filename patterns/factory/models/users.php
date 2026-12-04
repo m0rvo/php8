@@ -15,7 +15,22 @@ class Users extends Collection
                  'igorsimdyanov@gmail.com',
                  'password',
                  'Игорь',
-                 'Симдянов')
+                 'Симдянов'),
+            new User(
+                 'ivan.ivanov@example.com',
+                 'password',
+                 'Иван',
+                 'Иванов'),
+            new User(
+                 'anna.smirnova@example.com',
+                 'password',
+                 'Анна',
+                 'Смирнова'),
+            new User(
+                 'petr.petrov@example.com',
+                 'password',
+                 'Пётр',
+                 'Петров')
         ];
         parent::__construct($users);
     }
